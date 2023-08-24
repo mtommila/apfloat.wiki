@@ -4,6 +4,16 @@
 
 * The Maven `settings.xml` must contain the correct snapshot and staging servers with username and (encrypted) password
 * Also gpg must be installed and the pgp keys must be set up
+
+### Snapshot deployment
+
+Quick snapshot deploy without running tests:
+```
+mvn -am clean install javadoc:javadoc javadoc:jar source:jar deploy -DskipTests=true
+```
+
+### Release
+
 ```
 mvn release:clean
 mvn release:prepare
