@@ -16,8 +16,8 @@ mvn -am clean install javadoc:javadoc javadoc:jar source:jar deploy -DskipTests=
 
 ```
 mvn release:clean
-mvn release:prepare
-mvn release:perform
+mvn -Darguments=-DskipTests release:prepare
+mvn -Darguments=-DskipTests release:perform
 ```
 
 * Notice next version, is it the default or next major release
@@ -57,5 +57,5 @@ mvn -N antrun:run@release
 * Make sure GraalVM bin directory is in the path
 
 ```
-native-image --static org.apfloat.php.CalculatorWrapper calculator -cp classes:applet.jar:apfloat.jar:calc.jar --no-fallback
+native-image --static org.apfloat.php.CalculatorWrapper calculator -cp classes:applet.jar:apfloat.jar:calc.jar --no-fallback --gc=G1 --pgo
 ```
