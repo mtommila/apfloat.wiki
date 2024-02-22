@@ -57,5 +57,5 @@ mvn -N antrun:run@release
 * Make sure GraalVM bin directory is in the path
 
 ```
-native-image --static org.apfloat.php.CalculatorWrapper calculator -cp classes:applet.jar:apfloat.jar:calc.jar --no-fallback --gc=G1 --pgo
+native-image --static org.apfloat.php.CalculatorWrapper calculator -cp classes:applet.jar:apfloat.jar:calc.jar --no-fallback
 ```
