@@ -54,8 +54,8 @@ mvn -N antrun:run@release
 
 ### To build native calculator image
 
-* Make sure GraalVM bin directory is in the path
+* Make sure GraalVM (21) bin directory is in the path
 
 ```
-native-image --static org.apfloat.php.CalculatorWrapper calculator -cp classes:applet.jar:apfloat.jar:calc.jar --no-fallback
+native-image --static org.apfloat.php.CalculatorWrapper calculator -cp classes:applet.jar:apfloat.jar:calc.jar --no-fallback -R:MaxHeapSize=512M
 ```
