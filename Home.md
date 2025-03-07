@@ -57,5 +57,5 @@ mvn -N antrun:run@release
 * Make sure GraalVM (21) bin directory is in the path
 
 ```
-native-image --static org.apfloat.php.CalculatorWrapper calculator -cp classes:applet.jar:apfloat.jar:calc.jar --no-fallback -R:MaxHeapSize=512M
+native-image --static org.apfloat.php.CalculatorWrapper calculator -cp classes:applet.jar:apfloat.jar:calc.jar --no-fallback -R:MaxHeapSize=200M
 ```
