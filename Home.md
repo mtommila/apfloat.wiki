@@ -9,7 +9,7 @@
 
 Quick snapshot deploy without running tests:
 ```
-mvn -am clean install javadoc:javadoc javadoc:jar source:jar deploy -DskipTests=true
+mvn clean deploy -DskipTests=true
 ```
 
 ### Release
