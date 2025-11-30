@@ -40,8 +40,8 @@ git push --tags
 ```
 
 * Release see
-  * http://central.sonatype.org/pages/ossrh-guide.html
-  * http://central.sonatype.org/pages/releasing-the-deployment.html
+  * https://central.sonatype.org/publish/publish-portal-guide/
+  * https://central.sonatype.com/publishing
 
 ### To build download zip packages
 
